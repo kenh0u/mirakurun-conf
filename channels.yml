@@ -1,39 +1,23 @@
-- name: NHK総合東京
+- name: tbc東北放送
   type: GR
-  channel: '27'
+  channel: '19'
 
-- name: NHK総合宇都宮
+- name: NHKEテレ仙台
   type: GR
-  channel: '47'
+  channel: '13'
 
-- name: NHKEテレ東京
+- name: NHK総合仙台
   type: GR
-  channel: '26'
+  channel: '17'
 
-- name: とちぎテレビ
-  type: GR
-  channel: '29'
-
-- name: 日本テレビ
-  type: GR
-  channel: '25'
-
-- name: テレビ朝日
+- name: 宮城テレビ放送
   type: GR
   channel: '24'
 
-- name: TBS
+- name: khb東日本放送
   type: GR
-  channel: '22'
+  channel: '28'
 
-- name: テレビ東京
-  type: GR
-  channel: '23'
-
-- name: フジテレビジョン
+- name: 仙台放送
   type: GR
   channel: '21'
-
-- name: TOKYO MX
-  type: GR
-  channel: '16'
